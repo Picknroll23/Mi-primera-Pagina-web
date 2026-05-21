@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ivan Prieto</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"></div>
+
+  <header class="header">
+    <div class="header__contenedor">
+      <a href="#inicio" class="header__logo">Ivan Prieto</a>
+      <nav class="header__nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero__contenido reveal">
+        <img
+          src="images/ivan-prieto.png"
+          alt="Foto de Ivan Prieto"
+          class="hero__foto"
+          width="280"
+          height="280"
+        >
+        <h1>Ivan Prieto</h1>
+        <p class="hero__subtitulo">Bienvenido a mi página personal</p>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="seccion">
+      <div class="seccion__contenedor reveal reveal--delay-1">
+        <h2>Sobre mí</h2>
+        <p>
+          Hola, soy Ivan Prieto. Esta es mi primera página web, donde comparto
+          un poco sobre quién soy y cómo puedes contactarme.
+        </p>
+        <p>
+          Me gusta aprender cosas nuevas, conocer personas y seguir mejorando
+          cada día. Si quieres saludarme o hablar conmigo, puedes usar la
+          sección de contacto más abajo.
+        </p>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion seccion--contacto">
+      <div class="seccion__contenedor reveal reveal--delay-2">
+        <h2>Contacto</h2>
+        <ul class="contacto__lista">
+          <li>
+            <strong>Correo:</strong>
+            <a href="mailto:ivan.prieto@ejemplo.com">ivan.prieto@ejemplo.com</a>
+          </li>
+          <li>
+            <strong>Teléfono:</strong>
+            <a href="tel:+1234567890">+1 (234) 567-890</a>
+          </li>
+          <li>
+            <strong>Ubicación:</strong>
+            Tu ciudad, país
+          </li>
+        </ul>
+        <p class="contacto__nota">
+          Puedes cambiar el correo, teléfono y ubicación en el archivo
+          <code>index.html</code> cuando quieras.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Ivan Prieto. Todos los derechos reservados.</p>
+  </footer>
+
+  <button type="button" class="btn-top" aria-label="Volver arriba" title="Volver arriba">
+    ↑
+  </button>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
